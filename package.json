@@ -1,0 +1,10 @@
+{
+  "name": "servicio-auth-caso",
+  "version": "1.0.0",
+  "description": "Servicio web REST de registro e inicio de sesion - GA7-220501096-AA5-EV01",
+  "main": "src/servidor.js",
+  "scripts": {
+    "start": "node src/servidor.js"
+  },
+  "author": "Juan Pablo Gutierrez Diaz"
+}
